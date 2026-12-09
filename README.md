@@ -4,7 +4,7 @@ Production-grade full-stack campus recovery platform featuring a **4-Agent Auton
 
 ## Live Deployments
 
-- **Frontend (Next.js App Router on Vercel):** https://findswarm-ai.vercel.app
+- **Frontend (Next.js App Router on Vercel):** https://foundly-bestiu.vercel.app
 - **Backend API (Express on Vercel):** https://findswarm-api.vercel.app
 - **GitHub Repository:** https://github.com/mamillaramcharan2174/foundly
 

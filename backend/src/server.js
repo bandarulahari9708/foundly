@@ -28,6 +28,8 @@ const ALLOWED_ORIGIN_PATTERNS = [
   /^http:\/\/localhost:\d+$/,
   /^https:\/\/findswarm-[a-z0-9-]+\.vercel\.app$/,
   /^https:\/\/findswarm-ai\.vercel\.app$/,
+  /^https:\/\/foundly\.vercel\.app$/,
+  /^https:\/\/foundly-[a-z0-9-]+\.vercel\.app$/,
 ];
 
 const app = express();
