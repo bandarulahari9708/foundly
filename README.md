@@ -6,7 +6,7 @@ Production-grade full-stack campus recovery platform featuring a **4-Agent Auton
 
 - **Frontend (Next.js App Router on Vercel):** https://findswarm-ai.vercel.app
 - **Backend API (Express on Vercel):** https://findswarm-api.vercel.app
-- **GitHub Repository:** https://github.com/mamillaramcharan2174/Findswarm
+- **GitHub Repository:** https://github.com/bandarulahari9708/Findswarm
 
 ---
 
